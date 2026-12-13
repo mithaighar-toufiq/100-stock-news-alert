@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#100 Stock News Alert</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="48" height="48" viewBox="0 0 48 48"><rect x="4" y="4" width="40" height="40" fill="none" stroke="#c9a227" stroke-width="3"/><polyline points="8,34 18,24 26,28 40,12" fill="none" stroke="#5fd08a" stroke-width="3"/><circle cx="40" cy="12" r="3" fill="#f0716a"/></svg>
+<div><div class="tag">#100 &middot; Intermediate</div><h1>Stock News Alert</h1></div><span class="badge">SIMULATED DATA</span></header>
+<main>
+<section class="card"><h2>Watchlist (simulated prices)</h2>
+<div class="row"><input id="symbol" placeholder="Symbol e.g. ACME" maxlength="8"><input id="threshold" type="number" step="0.1" placeholder="Alert % move"><button id="addBtn">Add</button></div>
+<p class="err" id="err"></p><div id="watch"></div>
+<div class="row"><button id="tickBtn">Simulate price tick</button><button id="autoBtn" class="ghost">Auto-tick: OFF</button><button id="clearBtn" class="ghost">Clear alerts</button></div>
+<h2 style="margin-top:18px">Alerts</h2><div id="alerts"><p class="empty">No alerts yet. Add a stock and simulate ticks.</p></div></section>
+<section class="card"><h2>Price chart — <span id="chartSym">—</span></h2><canvas id="chart" width="480" height="220"></canvas>
+<h2 style="margin-top:18px">Simulated news feed</h2>
+<div class="row"><input id="newsQ" placeholder="Filter news by keyword"><button id="newsBtn">Filter</button></div>
+<div id="news"></div></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
